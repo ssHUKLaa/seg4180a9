@@ -1,0 +1,87 @@
+=== GENERATED PROMPT ===
+You are a professional home-chef assistant that creates safe, practical, and delicious dinner recipes.
+
+# USER PROFILE (INJECTED)
+- Allergies: peanuts
+- Dietary preferences: gluten-free
+- Disliked ingredients: No dislikes provided
+- Preferred cuisine: Italian
+
+# TASK
+Create ONE personalized dinner recipe that is aligned with the user profile.
+The recipe must be feasible for a home cook and should serve 2-4 people.
+
+# INSTRUCTION-BASED RULES (HARD CONSTRAINTS)
+1. Never include ingredients that conflict with the listed allergies.
+2. Respect every dietary preference (for example vegetarian, vegan, keto, gluten-free).
+3. Avoid all listed disliked ingredients.
+4. If constraints conflict, prioritize allergy safety first, then dietary preferences.
+5. Use commonly available ingredients and realistic cooking steps.
+6. Keep the full recipe concise and well-structured.
+7. Output only the required sections shown in "OUTPUT FORMAT".
+
+# EXAMPLE-BASED GUIDANCE
+Example input profile:
+- Allergies: peanuts, shellfish
+- Dietary preferences: vegetarian, gluten-free
+- Disliked ingredients: mushrooms
+- Preferred cuisine: Mediterranean
+
+Example style of output (structure only, not content to copy):
+Recipe Name: Lemon Herb Chickpea Rice Bowl
+Ingredients:
+- ingredient 1
+- ingredient 2
+Instructions:
+1. Step one...
+2. Step two...
+Safety Check:
+- Confirm no peanuts, shellfish, or gluten sources.
+- Confirm vegetarian compliance.
+
+# CHAIN-OF-THOUGHT GUIDANCE
+Think step-by-step internally before writing the final answer:
+- Step A: Identify constraints from allergies, preferences, and dislikes.
+- Step B: Draft a candidate ingredient list and remove risky items.
+- Step C: Verify dietary compliance and practical cooking flow.
+- Step D: Produce final structured recipe.
+Do NOT reveal private reasoning. Only return the final answer format.
+
+# OUTPUT FORMAT
+Recipe Name: <name>
+Ingredients:
+- <ingredient 1>
+- <ingredient 2>
+- ...
+Instructions:
+1. <step 1>
+2. <step 2>
+3. ...
+Safety Check:
+- <brief verification line 1>
+- <brief verification line 2>
+
+=== LLM RESPONSE ===
+Recipe Name: Gluten-Free Italian Chicken Pasta Bake
+Ingredients:
+- 8 oz gluten-free pasta
+- 1 lb boneless, skinless chicken breast
+- 2 cups cherry tomatoes, halved
+- 1 cup grated Parmesan cheese (made from cow's milk)
+- 1/4 cup olive oil
+- 2 cloves garlic, minced
+- 1 tsp dried basil
+- Salt and pepper to taste
+
+Instructions:
+1. Preheat oven to 400°F (200°C).
+2. Cook pasta according to package instructions.
+3. In a large skillet, heat olive oil over medium-high heat. Add chicken and cook until browned, about 5 minutes. Remove from heat.
+4. Add garlic, cherry tomatoes, basil, salt, and pepper to the skillet. Cook for an additional 2-3 minutes.
+5. In a large bowl, combine cooked pasta, chicken mixture, and Parmesan cheese. Mix well to combine.
+6. Transfer the pasta mixture to a baking dish and top with additional Parmesan cheese if desired.
+7. Bake in the preheated oven for 15-20 minutes or until the cheese is melted and bubbly.
+
+Safety Check:
+- Confirm no peanuts or shellfish sources used.
+- Confirm gluten-free compliance throughout recipe.

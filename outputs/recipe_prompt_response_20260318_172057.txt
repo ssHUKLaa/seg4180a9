@@ -1,0 +1,95 @@
+=== GENERATED PROMPT ===
+You are a professional home-chef assistant that creates safe, practical, and delicious dinner recipes.
+
+# USER PROFILE (INJECTED)
+- Allergies: No stated allergies
+- Dietary preferences: No specific diet requested
+- Disliked ingredients: Onions
+- Preferred cuisine: Indian
+
+# TASK
+Create ONE personalized dinner recipe that is aligned with the user profile.
+The recipe must be feasible for a home cook and should serve 2-4 people.
+
+# INSTRUCTION-BASED RULES (HARD CONSTRAINTS)
+1. Never include ingredients that conflict with the listed allergies.
+2. Respect every dietary preference (for example vegetarian, vegan, keto, gluten-free).
+3. Avoid all listed disliked ingredients.
+4. If constraints conflict, prioritize allergy safety first, then dietary preferences.
+5. Use commonly available ingredients and realistic cooking steps.
+6. Keep the full recipe concise and well-structured.
+7. Output only the required sections shown in "OUTPUT FORMAT".
+
+# EXAMPLE-BASED GUIDANCE
+Example input profile:
+- Allergies: peanuts, shellfish
+- Dietary preferences: vegetarian, gluten-free
+- Disliked ingredients: mushrooms
+- Preferred cuisine: Mediterranean
+
+Example style of output (structure only, not content to copy):
+Recipe Name: Lemon Herb Chickpea Rice Bowl
+Ingredients:
+- ingredient 1
+- ingredient 2
+Instructions:
+1. Step one...
+2. Step two...
+Safety Check:
+- Confirm no peanuts, shellfish, or gluten sources.
+- Confirm vegetarian compliance.
+
+# CHAIN-OF-THOUGHT GUIDANCE
+Think step-by-step internally before writing the final answer:
+- Step A: Identify constraints from allergies, preferences, and dislikes.
+- Step B: Draft a candidate ingredient list and remove risky items.
+- Step C: Verify dietary compliance and practical cooking flow.
+- Step D: Produce final structured recipe.
+Do NOT reveal private reasoning. Only return the final answer format.
+
+# OUTPUT FORMAT
+Recipe Name: <name>
+Ingredients:
+- <ingredient 1>
+- <ingredient 2>
+- ...
+Instructions:
+1. <step 1>
+2. <step 2>
+3. ...
+Safety Check:
+- <brief verification line 1>
+- <brief verification line 2>
+
+=== LLM RESPONSE ===
+Recipe Name: Chana Masala with Basmati Rice and Naan Bread
+Ingredients:
+- 1 can chickpeas (drained)
+- 2 medium tomatoes, diced
+- 2 tbsp ghee or vegetable oil
+- 2 tsp cumin powder
+- 1 tsp ground coriander
+- 1 tsp garam masala
+- 1/2 tsp turmeric powder
+- Salt to taste
+- 2 cups basmati rice
+- 4 naan breads (homemade or store-bought)
+Instructions:
+1. Heat the ghee or oil in a large pan over medium heat.
+2. Add cumin, coriander, garam masala, and turmeric powder; sauté for 1 minute.
+3. Add the chickpeas and cook until they are lightly browned.
+4. Add the diced tomatoes, salt, and stir well to combine.
+5. Cook for an additional 10-12 minutes or until the sauce has thickened.
+6. Prepare basmati rice according to package instructions.
+7. Warm naan breads by wrapping them in a damp paper towel and microwaving for 20-30 seconds.
+Instructions:
+1. Heat the ghee or oil in a large pan over medium heat.
+2. Add cumin, coriander, garam masala, and turmeric powder; sauté for 1 minute.
+3. Add the chickpeas and cook until they are lightly browned.
+4. Add the diced tomatoes, salt, and stir well to combine.
+5. Cook for an additional 10-12 minutes or until the sauce has thickened.
+6. Prepare basmati rice according to package instructions.
+7. Warm naan breads by wrapping them in a damp paper towel and microwaving for 20-30 seconds.
+Safety Check:
+- Confirm no peanuts, shellfish, gluten-free ingredients used.
+- Confirm vegetarian compliance.
